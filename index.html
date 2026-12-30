@@ -10,10 +10,11 @@
   body {
     font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     background: linear-gradient(160deg, #6c5ce7, #a29bfe 60%, #74b9ff);
-    display: flex; align-items: center; justify-content: center;
+    display: flex; flex-direction: column; align-items: center;
+    min-height: 100vh;
     padding: 16px; color: #2d3436;
   }
-  .app { width: 100%; max-width: 560px; text-align: center; }
+  .app { width: 100%; max-width: 560px; text-align: center; margin: auto 0; }
   header h1 { color: #fff; font-size: 1.6rem; margin-bottom: 4px; text-shadow: 0 2px 6px rgba(0,0,0,.2); }
   #counter { color: rgba(255,255,255,.85); font-size: .95rem; }
   .card {
@@ -67,6 +68,8 @@
   background-size: cover;
   }
   .vk-footer {
+  width: 100%;
+  margin-top: auto;
   text-align: center;
   padding: 32px 16px 24px;
   color: #fff;
@@ -204,11 +207,11 @@ const QUESTIONS = [
   "Что бы ты поменял в школе, если бы мог?",
   "Какой учитель тебе нравится больше всего?",
   "Что тебе больше всего нравится в школе?",
-  "Какой предмет самый сложный?",
+  "Какой предмет в школе самый сложный?",
   "Что ты делаешь на перемене?",
   "Кем ты хотя бы раз в жизни хотел стать, когда вырастешь?",
-  "Самый смешной случай в школе?",
-  "Если бы ты мог учить целый класс — какому предмету?",
+  "Расскажи самый смешной случай в школе?",
+  "Если бы ты мог учить целый класс, то какому предмету?",
   "Что ты помнишь о своём первом школьном дне?",
   "Что, по-твоему, самое полезное в школе?",
   "Твоё любимое занятие на уроке?",
@@ -427,7 +430,7 @@ render();
   <p class="vk-text">Автор проекта: VladGo и его семья</p>
   <div class="vk-buttons">
     <a class="vk-btn vk-personal" href="https://vk.ru/vladgo11" target="_blank" rel="noopener">Личная страница</a>
-    <a class="vk-btn vk-community" href="https://vk.ru/club240483052" target="_blank" rel="noopener">Сообщество "Гуляем по Москве | VladGo</a>
+    <a class="vk-btn vk-community" href="https://vk.ru/club240483052" target="_blank" rel="noopener">Сообщество «Гуляем по Москве | VladGo»</a>
   </div>
 </footer>
 </body>
