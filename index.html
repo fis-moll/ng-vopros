@@ -52,12 +52,29 @@
     .card { padding: 24px 48px; }
     #question { font-size: 1.15rem; }
   }
+  .intro {
+    text-align: center;
+    padding: 40px 20px 10px;
+    color: #fff;
+    text-shadow: 0 1px 6px rgba(0,0,0,.6);
+  }
+  .intro h1 { font-size: 2.2em; margin: 0 0 15px; }
+  .intro p  { max-width: 640px; margin: 8px auto; line-height: 1.5; }
 </style>
 </head>
-<body>
+body {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('semia.png') no-repeat center center fixed;
+  background-size: cover;
+}
 <div class="app">
+  <header class="intro">
+  <h1>💬 Душевные вопросы</h1>
+  <p>Новый год — время не только мандаринов и салатов, но и разговоров, на которые обычно не хватает времени. Эта игра — про то, чтобы узнать друг друга чуть лучше: чем вы похожи, чем удивите и что никогда не замечали друг в друге.</p>
+  <p>Правила простые: соберитесь за столом с чаем (или чем угодно ещё), по очереди открывайте вопросы и честно отвечайте. Спорить нельзя, перебивать — тоже. Готовы? Поехали!</p>
+  </header>
   <header>
-    <h1>💬 Вопросы ребёнку</h1>
     <div id="counter">0 / 200 задано</div>
   </header>
 
