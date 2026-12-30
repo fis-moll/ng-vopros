@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Вопросы ребёнку</title>
+<title>Душевные вопросы. Игра для всей семьи.</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { height: 100%; }
@@ -66,14 +66,69 @@
     url('semia.png') no-repeat center center fixed;
   background-size: cover;
   }
+  .vk-footer {
+  text-align: center;
+  padding: 32px 16px 24px;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+}
+
+.vk-text {
+  margin: 0 0 16px;
+  font-size: 0.95em;
+  letter-spacing: 0.5px;
+}
+
+.vk-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.vk-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-size: 0.98em;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.vk-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.vk-personal {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.vk-personal:hover {
+  background: rgba(255, 255, 255, 0.32);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.vk-community {
+  background: #d93025; /* тёплый VK‑красный */
+  border: 1px solid rgba(217, 48, 37, 0.6);
+  color: #fff;
+}
+
+.vk-community:hover {
+  background: #c2251b;
+  border-color: #d93025;
+}
 </style>
 </head>
 <body>
 <div class="app">
   <header class="intro">
   <h1>💬 Душевные вопросы</h1>
-  <p>Новый год — время не только мандаринов и салатов, но и разговоров, на которые обычно не хватает времени. Эта игра — про то, чтобы узнать друг друга чуть лучше: чем вы похожи, чем удивите и что никогда не замечали друг в друге.</p>
-  <p>Правила простые: соберитесь за столом с чаем (или чем угодно ещё), по очереди открывайте вопросы и честно отвечайте. Спорить нельзя, перебивать — тоже. Готовы? Поехали!</p>
+  <p>Правила простые: соберитесь за общим столом, по очереди открывайте вопросы и честно отвечайте. Спорить нельзя, перебивать — тоже. Готовы? Поехали!</p>
   </header>
   <header>
     <div id="counter">0 / 200 задано</div>
@@ -368,5 +423,12 @@ document.addEventListener('keydown', e => {
 
 render();
 </script>
+<footer class="vk-footer">
+  <p class="vk-text">Автор проекта: VladGo и его семья</p>
+  <div class="vk-buttons">
+    <a class="vk-btn vk-personal" href="https://vk.ru/vladgo11" target="_blank" rel="noopener">Личная страница</a>
+    <a class="vk-btn vk-community" href="https://vk.ru/club240483052" target="_blank" rel="noopener">Сообщество "Гуляем по Москве | VladGo</a>
+  </div>
+</footer>
 </body>
 </html>
